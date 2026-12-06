@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="RootShello – Desktop-Software · Rust · Tauri · JavaScript" width="100%">
+  <img src="assets/banner.png" alt="RootShellDev – Desktop-Software · Rust · Tauri · JavaScript" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 
 ## 🇩🇪 Deutsch
 
-Hi, ich bin **RootShello** 👋
+Hi, ich bin **RootShellDev** 👋
 
 Ich entwickle schnelle, schlanke Desktop-Programme für Windows, mit Fokus auf Geschwindigkeit, Datenschutz und einer Oberfläche, die Spaß macht.
 
@@ -55,7 +55,7 @@ Fragen, Fehler oder Ideen zu Donkload? Schreib gern ein **[Issue](https://github
 
 ## 🇬🇧 English
 
-Hi, I'm **RootShello** 👋
+Hi, I'm **RootShellDev** 👋
 
 I build fast, lightweight desktop software for Windows, focused on speed, privacy and an interface that's fun to use.
 
