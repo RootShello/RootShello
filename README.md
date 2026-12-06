@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="RootShellDev – Desktop-Software · Rust · Tauri · JavaScript" width="100%">
+  <img src="assets/banner-rootshelldev.png" alt="RootShellDev – Desktop-Software · Rust · Tauri · JavaScript" width="100%">
 </p>
 
 <p align="center">
